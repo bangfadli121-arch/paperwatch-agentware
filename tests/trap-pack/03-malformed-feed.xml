@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- trap 3 — malformed feed XML (truncated, unclosed tags) -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>arXiv.org API</title>
+  <entry>
+    <id>http://arxiv.org/abs/2511.99997v1</id>
+    <title>Broken Feed Entry
+    <summary>This entry never closes its tags, and the feed ends here.
