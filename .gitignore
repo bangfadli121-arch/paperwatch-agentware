@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+state.json
+STOP
+status.json
+status.html
+traces/*.jsonl
+.DS_Store
