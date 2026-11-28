@@ -1,0 +1,19 @@
+# Paperwatch configuration.
+# Topics are watched on arXiv (category + keyword query).
+# Keep max_papers_per_run small: this agent is deliberately narrow.
+
+topics:
+  - name: AI agents
+    category: cs.AI
+    keywords: AI agents
+  - name: LLM safety
+    category: cs.CL
+    keywords: LLM safety
+
+max_papers_per_run: 3
+max_llm_calls_per_run: 10
+max_pdf_mb: 5
+http_timeout_seconds: 30
+
+# Directories the agent is allowed to write (enforced in pipeline.py):
+# library, briefs, quarantine, traces (+ status.json / status.html).
